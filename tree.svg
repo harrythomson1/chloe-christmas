@@ -1,0 +1,13 @@
+<svg viewBox="0 35 100 110">
+  <path d="M 40 90 L 60 90 L 60 120 L 40 120 Z"
+        fill="saddlebrown" />
+  <path d="M 50 39 L 30 60 L 70 60 Z
+          M 50 50 L 20 80 L 80 80 Z
+          M 50 70 L 10 100 L 90 100 Z"
+        fill="forestgreen" />
+  <circle id="bauble-1" class="bauble" cx="50" cy="45" r="3" fill="red" />
+  <circle id="bauble-2" class="bauble" cx="30" cy="76" r="3" fill="red" />
+  <circle id="bauble-3" class="bauble" cx="70" cy="76" r="3" fill="red" />
+  <circle id="bauble-4" class="bauble" cx="80" cy="97" r="3" fill="red" />
+  <circle id="bauble-5" class="bauble" cx="20" cy="97" r="3" fill="red" />
+</svg>
