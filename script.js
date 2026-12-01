@@ -6,3 +6,10 @@ async function loadTree() {
 }
 
 loadTree()
+
+document.querySelectorAll(".bauble").forEach(bauble => {
+    bauble.addEventListener("click", () => {
+        const hue = Math.floor(Math.random() * 360);
+        bauble.setAttribute("fill", `hsl(${hue}, 80%, 65%)`);
+    });
+});
